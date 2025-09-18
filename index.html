@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>8-1 句子填空挑戰</title>
+<title>9-1 句子填空挑戰</title>
 <style>
 body { font-family: sans-serif; max-width: 600px; margin: auto; text-align: center; padding: 30px 15px; }
 #logo, #logo-game { width: 150px; max-width: 80%; margin-bottom: 10px; display: block; margin-left: auto; margin-right: auto; }
@@ -46,7 +46,7 @@ if (password !== "1231") { alert("密碼錯誤，無法進入！"); window.locat
 
 <div id="game-area" class="hidden">
 <img id="logo-game" src="logo.png" alt="Logo"/>
-<div id="game-title">8-1 句子填空挑戰</div>
+<div id="game-title">9-1 句子填空挑戰</div>
 <div id="question-number"></div>
 <div id="timer" style="font-size:18px; color:red; margin-bottom:15px;"></div>
 <div class="question-zh" id="question-ch"></div>
@@ -68,18 +68,18 @@ if (password !== "1231") { alert("密碼錯誤，無法進入！"); window.locat
 
 <script>
 const questions = [
-{ audio: "11080101S.mp3", question: "아들은 ＿＿?", answer: "대학생", full: "아들은 대학생이 아니에요?", chinese: "兒子不是大學生嗎？" },
-{ audio: "11080102S.mp3", question: "옷은 ＿＿이 아니에요.", answer: "사만 구천 원", full: "옷은 사만 구천 원이 아니에요.", chinese: "衣服不是四萬九千元。" },
-{ audio: "11080103S.mp3", question: "그 회사원은 ＿＿가 아니에요.", answer: "제 동생 친구", full: "그 회사원은 제 동생 친구가 아니에요.", chinese: "那個上班族不是我妹妹的男朋友。" },
-{ audio: "11080104S.mp3", question: "＿＿이 아니에요. 부산이에요.", answer: "서울", full: "서울이 아니에요. 부산이에요.", chinese: "不是首爾，是釜山。" },
-{ audio: "11080105S.mp3", question: "여기는 ＿＿이 아니에요.", answer: "우리 집", full: "여기는 우리 집이 아니에요.", chinese: "這裡不是我家。" },
-{ audio: "11080106S.mp3", question: "＿＿이 아니에요. 내일이에요.", answer: "오늘", full: "오늘이 아니에요. 내일이에요.", chinese: "不是今天，是明天。" },
-{ audio: "11080107S.mp3", question: "이거는 ＿＿.", answer: "맥주", full: "이거는 맥주가 아니에요.", chinese: "這個不是啤酒。" },
-{ audio: "11080108S.mp3", question: "＿＿이 아니에요.", answer: "영어 책", full: "영어 책이 아니에요.", chinese: "這不是英文書。" },
-{ audio: "11080109S.mp3", question: "그 식당 사장님은 ＿＿이 아니에요.", answer: "일본 사람", full: "그 식당 사장님은 일본 사람이 아니에요.", chinese: "那個餐廳老闆不是日本人。" },
-{ audio: "11080110S.mp3", question: "언니는 ＿＿가 아니에요. 약사예요.", answer: "변호사", full: "언니는 변호사가 아니에요. 약사예요.", chinese: "姊姊不是律師，是藥師。" },
-{ audio: "11080111S.mp3", question: "이거는 바지예요. ＿＿가 아니에요.", answer: "치마", full: "이거는 바지예요. 치마가 아니에요.", chinese: "這是褲子不是裙子。" },
-{ audio: "11080112S.mp3", question: "그 미국 사람은 ＿＿가 아니에요.", answer: "우리 회사 동료", full: "그 미국 사람은 우리 회사 동료가 아니에요.", chinese: "那個美國人不是我們公司的同事。" }
+{ audio: "11090101S.mp3", question: "＿＿입니다.", answer: "고양이", full: "고양이입니다.", chinese: "是貓咪。" },
+{ audio: "11090102S.mp3", question: "＿＿입니다.", answer: "김밥", full: "김밥입니다.", chinese: "是紫菜飯卷。" },
+{ audio: "11090103S.mp3", question: "＿＿입니다.", answer: "선생님", full: "선생님입니다.", chinese: "是老師。" },
+{ audio: "11090104S.mp3", question: "＿＿습니다.", answer: "맛없", full: "맛없습니다.", chinese: "不好吃。" },
+{ audio: "11090105S.mp3", question: "＿＿습니다.", answer: "많", full: "많습니다.", chinese: "多。" },
+{ audio: "11090106S.mp3", question: "＿＿ㅂ니다.", answer: "만들", full: "만듭니다.", chinese: "製作。" },
+{ audio: "11090107S.mp3", question: "＿＿ㅂ니다.", answer: "숙제하", full: "숙제합니다.", chinese: "寫作業。" },
+{ audio: "11090108S.mp3", question: "＿＿습니까?", answer: "먹", full: "먹습니까?", chinese: "吃嗎？" },
+{ audio: "11090109S.mp3", question: "＿＿ㅂ니다.", answer: "바쁘", full: "바쁩니다.", chinese: "很忙。" },
+{ audio: "11090110S.mp3", question: "＿＿ㅂ니다.", answer: "비싸", full: "너무 비쌉니다.", chinese: "很貴。" },
+{ audio: "11090111S.mp3", question: "＿＿ㅂ니다.", answer: "기다리", full: "기다립니다.", chinese: "等待。" },
+{ audio: "11090112S.mp3", question: "＿＿ㅂ니다.", answer: "여행하", full: "여행합니다.", chinese: "旅行。" }
 ];
 
 const modeSelectDiv=document.getElementById("mode-select");
@@ -103,8 +103,8 @@ let shuffledQuestions=[],current=0,correct=0,finalScore=0;
 let timer=null,timeLeft=0,timerStarted=false,currentMode=null,startTime=null;
 
 // 顯示標題與送表單標題
-const displayTitle = "8-1 句子填空挑戰";
-const fullTitle = "11-8-1 句子填空挑戰";
+const displayTitle = "9-1 句子填空挑戰";
+const fullTitle = "11-9-1 句子填空挑戰";
 
 function shuffle(array){for(let i=array.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[array[i],array[j]]=[array[j],array[i]];}return array;}
 
